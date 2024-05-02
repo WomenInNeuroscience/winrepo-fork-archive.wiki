@@ -1,8 +1,9 @@
 TODO:
 
 * Setting up your development environment
-* Deploying your own version of WinRepo to pythonanywhere
-* Deploying to live version
+* Include Google Doc content here, about:
+  * Deploying your own version of WinRepo to pythonanywhere
+  * Deploying to live version
 
 Parts of the system
 * Admin page
